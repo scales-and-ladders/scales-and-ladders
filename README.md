@@ -12,10 +12,10 @@
   A deep dive into Python Object-oriented Programming, built while preparing for the PCAP certification.  
   Includes runnable notebooks, diagrams, mental models, and Python internals explorations.
 
-- **python-scaly-tools**
+- **python-scaly-tools**  
   Python metadata introspection tool for visualising attribute origination across classes, instances, MRO, metaclasses, and other objects.
 
-- **jwst-science-calibration-pipeline**
+- **jwst-science-calibration-pipeline**  
   UNOFFICIAL personal repo on JWST science data calibration pipeline. It is not affiliated in any way with JWST, NASA, ESA, or CSA.
   It was developed as part of a collaborative IBM engineering project, but is not an official publication.
 
