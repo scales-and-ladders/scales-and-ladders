@@ -6,7 +6,7 @@
 
 **Scales and Ladders** is a Python learning and experimentation project.
 
-## 📚 Main Repository
+## 📚 Main Repositories
 
 - **python-pcap-notes**  
   A deep dive into Python Object-oriented Programming, built while preparing for the PCAP certification.  
